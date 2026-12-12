@@ -1,7 +1,7 @@
 <h1 align="center">homebrew-tap</h1>
 
 <p align="center">
-  <strong>A Homebrew tap for my command-line tools: feedscan and inspect-certificate.</strong>
+  <strong>A Homebrew tap for my command-line tools: feedscan, inspect-certificate and serversnag.</strong>
 </p>
 
 The files here are written by the release automation of each tool, so this is only where
@@ -13,12 +13,13 @@ brew tap meysam81/tap
 
 ## What it installs
 
-Both are casks, so each command needs `--cask`:
+All are casks, so each command needs `--cask`:
 
-| Tool                                                                   | What it does                                              | Install                                                |
-| ---------------------------------------------------------------------- | --------------------------------------------------------- | ------------------------------------------------------ |
-| [feedscan](https://github.com/meysam81/feedscan)                       | Finds active RSS and Atom feeds linked from any web page. | `brew install --cask meysam81/tap/feedscan`            |
-| [inspect-certificate](https://github.com/meysam81/inspect-certificate) | Shows detailed information about SSL/TLS certificates.    | `brew install --cask meysam81/tap/inspect-certificate` |
+| Tool                                                                   | What it does                                                             | Install                                                |
+| ---------------------------------------------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------ |
+| [feedscan](https://github.com/meysam81/feedscan)                       | Finds active RSS and Atom feeds linked from any web page.                | `brew install --cask meysam81/tap/feedscan`            |
+| [inspect-certificate](https://github.com/meysam81/inspect-certificate) | Shows detailed information about SSL/TLS certificates.                   | `brew install --cask meysam81/tap/inspect-certificate` |
+| [serversnag](https://github.com/developer-friendly/serversnag)         | Alerts you when a sold-out Hetzner Cloud server type is orderable again. | `brew install --cask meysam81/tap/serversnag`          |
 
 Each cask downloads the release archive for your OS and CPU (macOS or Linux, Intel or ARM) from
 the tool's GitHub releases.
